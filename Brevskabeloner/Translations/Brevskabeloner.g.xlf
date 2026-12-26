@@ -1,0 +1,124 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="en-US" original="Brevskabeloner">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 2520614153 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Brevskabeloner</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Brevskabeloner - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2520614153 - Field 2836664226 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Brevkode</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Brevskabeloner - Field Brevkode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2520614153 - Field 2296142034 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Brevtekst</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Brevskabeloner - Field Brevtekst - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2520614153 - Field 3614692288 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sprogkode</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Brevskabeloner - Field Sprogkode - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3678399916 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Brevskabelon</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Brevskabelon - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3678399916 - NamedType 1094960611" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Brevskabelon_%1_%2.pdf</source>
+          <note from="Developer" annotates="general" priority="2">Filename for save the PDF file, %1 = Brevkode, %2 = Sprogkode</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Brevskabelon - NamedType FilenamepdfLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 3678399916 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Generelt</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Brevskabelon - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3678399916 - Control 2836664226 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Angiver koden på brevskabelonen.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Brevskabelon - Control Brevkode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3678399916 - Control 2735438514 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Angiver HTML- eller brødteksten til brevskabelonen.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Brevskabelon - Control RedigerbarTekst - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3678399916 - Control 2735438514 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Brevtekst</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Brevskabelon - Control RedigerbarTekst - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3678399916 - Control 3614692288 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Angiver sprogkoden (f.eks. DAN) på brevskabelonen.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Brevskabelon - Control Sprogkode - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3678399916 - Action 1990115655 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Genererer og downloader brevskabelonen som PDF.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Brevskabelon - Action ForhaandsvisBrev - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3678399916 - Action 1990115655 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Forhåndsvis brev (PDF)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Brevskabelon - Action ForhaandsvisBrev - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3678399916 - Action 1860767824 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Indsætter en standard HTML-brevskabelon.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Brevskabelon - Action IndsaetEksempel - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3678399916 - Action 1860767824 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Indsæt HTML-skabelon</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Brevskabelon - Action IndsaetEksempel - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3678399916 - Action 1860767824 - Method 1377591017 - NamedType 496114210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>&lt;b&gt;%1&lt;/b&gt;,&lt;br/&gt;&lt;br/&gt;Tak for din henvendelse vedrørende &lt;i&gt;%2&lt;/i&gt;.&lt;br/&gt;&lt;br/&gt;Med venlig hilsen&lt;br/&gt;&lt;b&gt;%3&lt;/b&gt;</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Modtager, %2 = Emne, %3 = Afsender</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Brevskabelon - Action IndsaetEksempel - Method OnAction - NamedType DefaultHtmlTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 3678399916 - Action 1860767824 - Method 1377591017 - NamedType 1744315557" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vil du overskrive den nuværende tekst med en standardskabelon?</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Brevskabelon - Action IndsaetEksempel - Method OnAction - NamedType ConfirmOverwriteLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 2394550187 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Test Brevskabeloner</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Test Brevskabeloner - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2394550187 - Control 2346885236 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kundefletning</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Test Brevskabeloner - Control Options - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2394550187 - Control 1799957115 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Viser navnet på den valgte kunde.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Test Brevskabeloner - Control CustomerNameField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 2394550187 - Control 1799957115 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kundenavn</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Test Brevskabeloner - Control CustomerNameField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2394550187 - Control 328206769 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vælg den kunde, der skal flettes ind i brevet.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Test Brevskabeloner - Control CustomerNoField - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 2394550187 - Control 328206769 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kundenr.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Test Brevskabeloner - Control CustomerNoField - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

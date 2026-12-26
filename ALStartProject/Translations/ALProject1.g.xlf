@@ -1,0 +1,234 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="en-US" original="ALProject1">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 3503765143 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Visit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Customer Visit - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3503765143 - Field 4190130733 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Customer Visit - Field Customer No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3503765143 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Customer Visit - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3503765143 - Field 222620933 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Notes</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Customer Visit - Field Notes - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3503765143 - Field 3005499407 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Visit Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Customer Visit - Field Visit Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3340738235 - NamedType 3709694387" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Automatic log: Invoice %1 posted</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Sales Invoice No.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Sales Post Subscribers - NamedType AutoLogNoteLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 1708705999 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Visit API</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visit API - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1708705999 - Control 1108861191 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visit API - Control customerNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1708705999 - Control 2683860767 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visit API - Control entryNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1708705999 - Control 2686962215 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Id</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visit API - Control id - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1708705999 - Control 2100353829 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Notes</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visit API - Control notes - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1708705999 - Control 3803547567 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Visit Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visit API - Control visitDate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3333306239 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Rediger besøgsnote</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visit Note Dialog - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2703671171 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Besøgsnoter</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visit Notes Part - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2703671171 - NamedType 583885293" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dobbeltklik på teksten for at redigere besøgsnoten.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visit Notes Part - NamedType EditTooltipLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 2286388322 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kundebesøg</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visits - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2286388322 - Control 4190130733 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Number of the Customer</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visits - Control Customer No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2286388322 - Control 883711285 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Running number</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visits - Control Entry No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2286388322 - Control 222620933 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Notes about the visit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visits - Control Notes - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2286388322 - Control 3005499407 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Date of the visit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visits - Control Visit Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2286388322 - Action 3427126354 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Åbner et stort tekstfelt til redigering af noten for det valgte besøg.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visits - Action EditLongNote - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2286388322 - Action 3427126354 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Rediger note</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visits - Action EditLongNote - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2286388322 - Action 1650223773 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Åbner og udskriver en oversigt over de valgte kundebesøg.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visits - Action PrintVisits - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2286388322 - Action 1650223773 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Udskriv oversigt</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visits - Action PrintVisits - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3172436797 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kundebesøg</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visits FactBox - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3172436797 - Control 222620933 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Notes about the visit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visits FactBox - Control Notes - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3172436797 - Control 3005499407 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Date of the visit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Customer Visits FactBox - Control Visit Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 4073117460 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kundebesøgsoversigt</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Customer Visits Report - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4073117460 - NamedType 1848556807" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filter: %1</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Active filters on Customer Visit</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Customer Visits Report - NamedType FilterHeaderLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 4073117460 - NamedType 4003629763" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1: %2</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Customer No, %2 = Customername</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Customer Visits Report - NamedType HeaderCustomerLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 4073117460 - ReportLabel 3040577680" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kundebesøgsoversigt</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Customer Visits Report - ReportLabel ReportTitleLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 4073117460 - ReportLabel 817116273" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Visit Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Customer Visits Report - ReportLabel VisitDateLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 4073117460 - ReportLayout 3367648989 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Standard RDLC-layout</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Customer Visits Report - ReportLayout RDLCLayout - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 4073117460 - ReportLayout 3548004808 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Standard Word-layout</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Customer Visits Report - ReportLayout WordLayout - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3086352627 - Action 4235580127 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Opretter et nyt kundebesøg med dags dato.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Action Ext - Action LogVisit - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3086352627 - Action 4235580127 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Registrer besøg</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Action Ext - Action LogVisit - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3086352627 - Action 3171271721 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Udskriver en oversigt over registrerede kundebesøg for denne debitor.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext - Action PrintCustomerVisits - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3086352627 - Action 3171271721 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Kundebesøgsoversigt</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext - Action PrintCustomerVisits - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3086352627 - Control 1122541327 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Viser det samlede antal registrerede kundebesøg. Klik på tallet for at åbne listen.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext - Control Customer Visits Count - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3086352627 - Control 3443184985 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Angiver kundens prioriteringsniveau.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext - Control Priority Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3086352627 - Action 4037167071 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Viser alle registrerede kundebesøg for denne debitor.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Visits Link - Action ShowCustomerVisits - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3086352627 - Action 4037167071 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>Kundebesøg</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Visits Link - Action ShowCustomerVisits - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2204447775 - Field 1122541327 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1994964448">
+          <source>Antal kundebesøg</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Customer Ext - Field Customer Visits Count - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2204447775 - Field 3443184985 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1994964448">
+          <source>Prioritetskode</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Customer Ext - Field Priority Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2204447775 - Field 3443184985 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1994964448">
+          <source> ,Lav,Normal,Høj</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Customer Ext - Field Priority Code - Property OptionCaption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>
