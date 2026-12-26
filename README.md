@@ -1,2 +1,1 @@
-Microsoft Dynamic Business Central Externsions
-
+Test of externsions for Microsoft Dynamic Business Central.
