@@ -1,1 +1,1 @@
-Test of externsions for Microsoft Dynamic Business Central.
+Test of extensions for Microsoft Dynamic Business Central.
