@@ -1,6 +1,7 @@
 Namespace Kundelabels;
 
 using Microsoft.Foundation.Address;
+using System.Globalization;
 using Microsoft.Sales.Customer;
 using System.Utilities;
 
@@ -29,7 +30,11 @@ report 50301 "Customer Labels 3 Columns"
             end;
 
             trigger OnAfterGetRecord()
+            var
+                LanguageMgt: Codeunit Language;
             begin
+                CurrReport.Language := LanguageMgt.GetLanguageIdOrDefault(Customer."Language Code");
+
                 ColIndex += 1;
                 if ColIndex = 1 then
                     RowCount += 1;
